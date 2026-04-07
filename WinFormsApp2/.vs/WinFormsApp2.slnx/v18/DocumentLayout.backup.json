@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|d:\\th\u01B0 mu\u0323c m\u01A1\u0301i\\qlgh_1\\qlls-windowsform\\winformsapp2\\winformsapp2\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|solutionrelative:winformsapp2\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|d:\\th\u01B0 mu\u0323c m\u01A1\u0301i\\qlgh_1\\qlls-windowsform\\winformsapp2\\winformsapp2\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|solutionrelative:winformsapp2\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\winformsapp2\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|solutionrelative:winformsapp2\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|d:\\th\u01B0 mu\u0323c m\u01A1\u0301i\\qlgh_1\\qlls-windowsform\\winformsapp2\\winformsapp2\\account.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|solutionrelative:winformsapp2\\account.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\winformsapp2\\dataview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|solutionrelative:winformsapp2\\dataview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\winformsapp2\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|solutionrelative:winformsapp2\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|d:\\th\u01B0 mu\u0323c m\u01A1\u0301i\\qlgh_1\\qlls-windowsform\\winformsapp2\\winformsapp2\\dataview.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|solutionrelative:winformsapp2\\dataview.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|d:\\th\u01B0 mu\u0323c m\u01A1\u0301i\\qlgh_1\\qlls-windowsform\\winformsapp2\\winformsapp2\\dataview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|solutionrelative:winformsapp2\\dataview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|d:\\th\u01B0 mu\u0323c m\u01A1\u0301i\\qlgh_1\\qlls-windowsform\\winformsapp2\\winformsapp2\\calender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC5D3017-9F03-EC78-92D1-31A48FEDCC15}|WinFormsApp2\\WinFormsApp2.csproj|solutionrelative:winformsapp2\\calender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Account.cs [Design]",
+              "DocumentMoniker": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\Account.cs",
+              "RelativeDocumentMoniker": "WinFormsApp2\\Account.cs",
+              "ToolTip": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\Account.cs [Design]",
+              "RelativeToolTip": "WinFormsApp2\\Account.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T04:59:29.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\MainMenu.cs",
+              "RelativeDocumentMoniker": "WinFormsApp2\\MainMenu.cs",
+              "ToolTip": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\MainMenu.cs",
+              "RelativeToolTip": "WinFormsApp2\\MainMenu.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAYwGsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T04:51:11.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainMenu.cs [Design]",
+              "DocumentMoniker": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\MainMenu.cs",
+              "RelativeDocumentMoniker": "WinFormsApp2\\MainMenu.cs",
+              "ToolTip": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\MainMenu.cs [Design]",
+              "RelativeToolTip": "WinFormsApp2\\MainMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T04:51:10.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Account.Designer.cs",
+              "DocumentMoniker": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\Account.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp2\\Account.Designer.cs",
+              "ToolTip": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\Account.Designer.cs",
+              "RelativeToolTip": "WinFormsApp2\\Account.Designer.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAewDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T04:37:48.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Account.cs",
+              "DocumentMoniker": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\Account.cs",
+              "RelativeDocumentMoniker": "WinFormsApp2\\Account.cs",
+              "ToolTip": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\Account.cs",
+              "RelativeToolTip": "WinFormsApp2\\Account.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T04:33:27.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DataView.cs [Design]",
+              "DocumentMoniker": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\DataView.cs",
+              "RelativeDocumentMoniker": "WinFormsApp2\\DataView.cs",
+              "ToolTip": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\DataView.cs [Design]",
+              "RelativeToolTip": "WinFormsApp2\\DataView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T04:25:54.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataView.Designer.cs",
+              "DocumentMoniker": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\DataView.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp2\\DataView.Designer.cs",
+              "ToolTip": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\DataView.Designer.cs",
+              "RelativeToolTip": "WinFormsApp2\\DataView.Designer.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAewMEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T04:25:25.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Calender.cs",
+              "DocumentMoniker": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\Calender.cs",
+              "RelativeDocumentMoniker": "WinFormsApp2\\Calender.cs",
+              "ToolTip": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\Calender.cs",
+              "RelativeToolTip": "WinFormsApp2\\Calender.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAAABIBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T04:04:06.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataView.cs",
+              "DocumentMoniker": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\DataView.cs",
+              "RelativeDocumentMoniker": "WinFormsApp2\\DataView.cs",
+              "ToolTip": "D:\\Th\u01B0 mu\u0323c m\u01A1\u0301i\\QLGH_1\\QLLS-WINDOWSFORM\\WinFormsApp2\\WinFormsApp2\\DataView.cs",
+              "RelativeToolTip": "WinFormsApp2\\DataView.cs",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAswPAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:12:33.825Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

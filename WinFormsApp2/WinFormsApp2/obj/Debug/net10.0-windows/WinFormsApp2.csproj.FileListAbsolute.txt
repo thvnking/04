@@ -1,0 +1,737 @@
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.exe
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.deps.json
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.runtimeconfig.json
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.pdb
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Form1.resources
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.MainMenu.resources
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfo.cs
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\refint\WinFormsApp2.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.pdb
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.genruntimeconfig.cache
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\ref\WinFormsApp2.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Properties.Resources.resources
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Sign_in.resources
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Core.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Identity.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.ClientModel.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.Memory.Data.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.AssemblyReference.cache
+C:\Users\ADMIN\source\repos\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinForms.CF340A35.Up2Date
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.AssemblyReference.cache
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Form1.resources
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.MainMenu.resources
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Properties.Resources.resources
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Sign_in.resources
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfo.cs
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.sourcelink.json
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\refint\WinFormsApp2.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.pdb
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.exe
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.deps.json
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.runtimeconfig.json
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.pdb
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Core.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Identity.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.ClientModel.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.Memory.Data.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinForms.CF340A35.Up2Date
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.genruntimeconfig.cache
+D:\downloads\GiaoHang\WINDOWS-FORM-QLGH\WINDOWS-FORM-QLGH\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\ref\WinFormsApp2.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.exe
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.deps.json
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.runtimeconfig.json
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.pdb
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Core.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Identity.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.ClientModel.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.Memory.Data.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.AssemblyReference.cache
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Form1.resources
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.MainMenu.resources
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Properties.Resources.resources
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Sign_in.resources
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfo.cs
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinForms.CF340A35.Up2Date
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\refint\WinFormsApp2.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.pdb
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.genruntimeconfig.cache
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\ref\WinFormsApp2.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.Windows.Forms.DataVisualization.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinForms.DataVisualization.Utilities.dll
+D:\downloads\WINDOWS-FORM-QLGH-main\WINDOWS-FORM-QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinForms.DataVisualization.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.exe
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.deps.json
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.runtimeconfig.json
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.pdb
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Core.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Identity.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.Windows.Forms.DataVisualization.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.Common.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.DataVisualization.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.Design.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.WebDesign.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.WebForms.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.WinForms.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.SqlServer.Types.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.ClientModel.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.Memory.Data.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinForms.DataVisualization.Utilities.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinForms.DataVisualization.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.Common.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.Design.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.Common.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.Design.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.Common.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.Design.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.AssemblyReference.cache
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Form1.resources
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.MainMenu.resources
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Properties.Resources.resources
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Sign_in.resources
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfo.cs
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinForms.CF340A35.Up2Date
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\refint\WinFormsApp2.dll
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.pdb
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.genruntimeconfig.cache
+D:\downloads\QLGH-main\QLGH-main\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\ref\WinFormsApp2.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.exe
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.deps.json
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.runtimeconfig.json
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.pdb
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Core.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Identity.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.Windows.Forms.DataVisualization.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.Common.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.DataVisualization.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.Design.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.WebDesign.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.WebForms.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.WinForms.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.SqlServer.Types.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.ClientModel.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.Memory.Data.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinForms.DataVisualization.Utilities.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinForms.DataVisualization.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.Common.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.Design.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.Common.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.Design.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.Common.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.Design.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.AssemblyReference.cache
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Form1.resources
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.MainMenu.resources
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Properties.Resources.resources
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Sign_in.resources
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfo.cs
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.sourcelink.json
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinForms.CF340A35.Up2Date
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\refint\WinFormsApp2.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.pdb
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.genruntimeconfig.cache
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\ref\WinFormsApp2.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.DataView.resources
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\GumroadLicensing.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Hourglass.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Newtonsoft.Json.dll
+D:\github\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Calender.resources
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.AssemblyReference.cache
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Calender.resources
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Form1.resources
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.DataView.resources
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.MainMenu.resources
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Properties.Resources.resources
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Sign_in.resources
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfo.cs
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.sourcelink.json
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\refint\WinFormsApp2.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.pdb
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.exe
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.deps.json
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.runtimeconfig.json
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.pdb
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Core.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Identity.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\GumroadLicensing.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Hourglass.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.Windows.Forms.DataVisualization.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.Common.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.DataVisualization.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.Design.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.WebDesign.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.WebForms.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.WinForms.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.SqlServer.Types.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Newtonsoft.Json.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.ClientModel.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.Memory.Data.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinForms.DataVisualization.Utilities.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinForms.DataVisualization.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinForms.CF340A35.Up2Date
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.genruntimeconfig.cache
+D:\Thư mục mới\QLGH_1\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\ref\WinFormsApp2.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.exe
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.deps.json
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.runtimeconfig.json
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinFormsApp2.pdb
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Core.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Azure.Identity.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\GumroadLicensing.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Hourglass.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.Windows.Forms.DataVisualization.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.Common.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.DataVisualization.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.Design.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.WebDesign.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.WebForms.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.ReportViewer.WinForms.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Microsoft.SqlServer.Types.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\Newtonsoft.Json.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.ClientModel.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\System.Memory.Data.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinForms.DataVisualization.Utilities.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\WinForms.DataVisualization.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.AssemblyReference.cache
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Account.resources
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Calender.resources
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Form1.resources
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.DataView.resources
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.MainMenu.resources
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Properties.Resources.resources
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.Sign_in.resources
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.AssemblyInfo.cs
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.sourcelink.json
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinForms.CF340A35.Up2Date
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\refint\WinFormsApp2.dll
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.pdb
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\WinFormsApp2.genruntimeconfig.cache
+D:\Thư mục mới\QLGH_1\QLLS-WINDOWSFORM\WinFormsApp2\WinFormsApp2\obj\Debug\net10.0-windows\ref\WinFormsApp2.dll
